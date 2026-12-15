@@ -1,0 +1,14 @@
+<div align="center">
+
+<img src="assets/hero-630845.svg" alt="Vedraj Doifode. CSE student at RBU Nagpur. Built fast, shipped faster." width="100%"/>
+
+<img src="assets/tape-630845.svg" alt="" width="100%"/>
+
+<img src="assets/motto-630845.svg" alt="Build. Learn. Ship." width="100%"/>
+
+<img src="assets/stack-630845.svg" alt="Stack. Languages: Python, JavaScript, TypeScript, SQL, HTML, CSS. Frontend: React, Next.js, Vite, Tailwind CSS, Framer Motion, Streamlit, Leaflet. Backend and data: Node.js, Express, Prisma, PostgreSQL, REST APIs, Pandas, NumPy, Matplotlib. Platforms and tools: Firebase, Vercel, Render, Google Cloud, SAP S/4HANA, Git, Gemini API." width="100%"/>
+
+<a href="https://www.linkedin.com/in/vedraj-doifode-3994a32b8/"><img src="assets/connect-630845.svg" alt="Connect. Let's build something. LinkedIn." width="100%"/></a>
+<img src="assets/footer-630845.svg" alt="Thanks for stopping by." width="100%"/>
+
+</div>
